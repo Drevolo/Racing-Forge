@@ -1,0 +1,3958 @@
+{
+  "version": "2.26",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Página 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "IOpgN",
+          "x": 0,
+          "y": 0,
+          "name": "HQ Screen",
+          "clip": true,
+          "width": 1440,
+          "height": 900,
+          "fill": "$bg",
+          "children": [
+            {
+              "type": "frame",
+              "id": "e7wcFy",
+              "name": "Sidebar",
+              "width": 220,
+              "height": "fill_container",
+              "fill": "$bg-panel",
+              "layout": "vertical",
+              "gap": 6,
+              "padding": [
+                24,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "qrLwK",
+                  "name": "Brand",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "RACING\nFORGE",
+                  "lineHeight": 0.95,
+                  "fontFamily": "$font-heading",
+                  "fontSize": 28,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "NNlbE",
+                  "name": "Season Tag",
+                  "fill": "$accent",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "TEMPORADA 1985 // GESTAO",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "c7VOxx",
+                  "name": "Brand Rule",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$line"
+                },
+                {
+                  "type": "frame",
+                  "id": "BedsR",
+                  "name": "HQ Nav",
+                  "width": "fill_container",
+                  "fill": "$bg-panel-2",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "UnE88",
+                      "name": "HQ Active Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "$accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s1BsXp",
+                      "name": "HQ Index",
+                      "fill": "$accent",
+                      "content": "01",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PVMbW",
+                      "name": "HQ Label",
+                      "fill": "$text-primary",
+                      "content": "HQ",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "700",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vEuhj",
+                  "name": "Oficina Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SeZny",
+                      "name": "Oficina Active Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "l52MsO",
+                      "name": "Oficina Index",
+                      "fill": "$text-muted",
+                      "content": "02",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KqiRz",
+                      "name": "Oficina Label",
+                      "fill": "$text-secondary",
+                      "content": "OFICINA",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CVdZj",
+                  "name": "Dyno Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "UQLIM",
+                      "name": "Dyno Active Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f8sEx",
+                      "name": "Dyno Index",
+                      "fill": "$text-muted",
+                      "content": "03",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UQMjj",
+                      "name": "Dyno Label",
+                      "fill": "$text-secondary",
+                      "content": "DYNO",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PqHPD",
+                  "name": "P&D Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FAU39",
+                      "name": "P&D Active Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xHkWW",
+                      "name": "P&D Index",
+                      "fill": "$text-muted",
+                      "content": "04",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EjdVz",
+                      "name": "P&D Label",
+                      "fill": "$text-secondary",
+                      "content": "P&D",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "knmfM",
+                  "name": "Equipe Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "t2PN86",
+                      "name": "Equipe Active Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pMNvf",
+                      "name": "Equipe Index",
+                      "fill": "$text-muted",
+                      "content": "05",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X8BFC6",
+                      "name": "Equipe Label",
+                      "fill": "$text-secondary",
+                      "content": "EQUIPE",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "o1qmI9",
+                  "name": "Corrida Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NnAgo",
+                      "name": "Corrida Active Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "n0fmOO",
+                      "name": "Corrida Index",
+                      "fill": "$text-muted",
+                      "content": "06",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wmeDY",
+                      "name": "Corrida Label",
+                      "fill": "$text-secondary",
+                      "content": "CORRIDA",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "m0Y8lG",
+                  "name": "Campeonato Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "gPX3w",
+                      "name": "Campeonato Active Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "U9bHN",
+                      "name": "Campeonato Index",
+                      "fill": "$text-muted",
+                      "content": "07",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AdwRv",
+                      "name": "Campeonato Label",
+                      "fill": "$text-secondary",
+                      "content": "CAMPEONATO",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ub6s3",
+                  "name": "Sidebar Spacer",
+                  "width": "fill_container",
+                  "height": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "PVrVQ",
+                  "name": "Budget Box",
+                  "width": "fill_container",
+                  "fill": "$bg-inset",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": 12,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FK4P9",
+                      "name": "Budget Label",
+                      "fill": "$text-muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "ORCAMENTO",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 9,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "UMMAk",
+                      "name": "Budget Value",
+                      "fill": "$ok",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "$ 2.450.000",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "f9JLwk",
+              "name": "Sidebar Divider",
+              "width": 1,
+              "height": "fill_container",
+              "fill": "$line"
+            },
+            {
+              "type": "frame",
+              "id": "Kmf3p",
+              "name": "Main",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "v7lyv",
+                  "name": "Header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PNmPJ",
+                      "name": "Header Left",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kf5UM",
+                          "name": "Eyebrow",
+                          "fill": "$accent",
+                          "textGrowth": "fixed-width",
+                          "width": 300,
+                          "content": "VISAO GERAL DA EQUIPE",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "p40mAw",
+                          "name": "Title",
+                          "fill": "$text-primary",
+                          "content": "QUARTEL-GERAL",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f9d8i",
+                      "name": "Header Right",
+                      "gap": 24,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MVgGd",
+                          "name": "PROXIMA CORRIDA Block",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "g0d8XM",
+                              "name": "PROXIMA CORRIDA Label",
+                              "fill": "$text-muted",
+                              "content": "PROXIMA CORRIDA",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "kkXEB",
+                              "name": "PROXIMA CORRIDA Value",
+                              "fill": "$text-primary",
+                              "content": "GP SAN MARINO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k576Q",
+                          "name": "RODADA Block",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dxWJi",
+                              "name": "RODADA Label",
+                              "fill": "$text-muted",
+                              "content": "RODADA",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "cypG1",
+                              "name": "RODADA Value",
+                              "fill": "$text-secondary",
+                              "content": "02 / 16",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pPxM5",
+                  "name": "Stats Row",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "OqM1H",
+                      "name": "ORCAMENTO Card",
+                      "width": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mWJsP",
+                          "name": "ORCAMENTO Top Line",
+                          "width": "fill_container",
+                          "height": 2,
+                          "fill": "$ok"
+                        },
+                        {
+                          "type": "text",
+                          "id": "t3gfOh",
+                          "name": "ORCAMENTO Label",
+                          "fill": "$text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "ORCAMENTO",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "sYrSL",
+                          "name": "ORCAMENTO Value",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "$ 2.450.000",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OWetN",
+                          "name": "ORCAMENTO Sub",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "SALDO DISPONIVEL",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "QFwmG",
+                      "name": "MOTOR Card",
+                      "width": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "wPZ1O",
+                          "name": "MOTOR Top Line",
+                          "width": "fill_container",
+                          "height": 2,
+                          "fill": "$accent"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OV23P",
+                          "name": "MOTOR Label",
+                          "fill": "$text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "MOTOR",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "KQgVX",
+                          "name": "MOTOR Value",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "1.5L TURBO V6",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "h5Ywjb",
+                          "name": "MOTOR Sub",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "CONFIGURACAO ATUAL",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "G8UfZ",
+                      "name": "CONFIABILIDADE Card",
+                      "width": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "EwjNM",
+                          "name": "CONFIABILIDADE Top Line",
+                          "width": "fill_container",
+                          "height": 2,
+                          "fill": "$warn"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dpT2C",
+                          "name": "CONFIABILIDADE Label",
+                          "fill": "$text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "CONFIABILIDADE",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "IL6jo",
+                          "name": "CONFIABILIDADE Value",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "78%",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ltzP3",
+                          "name": "CONFIABILIDADE Sub",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "ULTIMO TESTE DYNO",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CPDKM",
+                      "name": "P&D Card",
+                      "width": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "crCg4",
+                          "name": "P&D Top Line",
+                          "width": "fill_container",
+                          "height": 2,
+                          "fill": "$text-primary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DXXN7",
+                          "name": "P&D Label",
+                          "fill": "$text-muted",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "P&D",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "text",
+                          "id": "HjrwJ",
+                          "name": "P&D Value",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "2 PROJETOS",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "QCN6K",
+                          "name": "P&D Sub",
+                          "fill": "$text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "EM ANDAMENTO",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 9,
+                          "fontWeight": "normal",
+                          "letterSpacing": 0.5
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "P9828",
+                  "name": "Content",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VApX3",
+                      "name": "Status Panel",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "UAuzf",
+                          "name": "Panel Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bGIwo",
+                              "name": "Panel Title",
+                              "fill": "$text-primary",
+                              "content": "STATUS DO CARRO - CHASSI A",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "mLO0G",
+                              "name": "Panel Ref",
+                              "fill": "$text-muted",
+                              "content": "REF. 85-A/02",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ORvy4",
+                          "name": "Panel Rule",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$line"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fVxgp",
+                          "name": "MOTOR / PU Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "TOCi7",
+                              "name": "MOTOR / PU Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "kvvDc",
+                                  "name": "MOTOR / PU Label",
+                                  "fill": "$text-secondary",
+                                  "content": "MOTOR / PU",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 0.5
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "RPcyG",
+                                  "name": "MOTOR / PU Val",
+                                  "fill": "$warn",
+                                  "content": "78%",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "lPHqk",
+                              "name": "MOTOR / PU Track",
+                              "width": "fill_container",
+                              "height": 4,
+                              "fill": "$bg-inset",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "hOkYM",
+                                  "name": "MOTOR / PU Fill",
+                                  "width": 546,
+                                  "height": "fill_container",
+                                  "fill": "$warn"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "J19Xe",
+                          "name": "CAMBIO Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "a9HTCY",
+                              "name": "CAMBIO Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hbYyY",
+                                  "name": "CAMBIO Label",
+                                  "fill": "$text-secondary",
+                                  "content": "CAMBIO",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 0.5
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ZaZCx",
+                                  "name": "CAMBIO Val",
+                                  "fill": "$ok",
+                                  "content": "92%",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "e6Tfj",
+                              "name": "CAMBIO Track",
+                              "width": "fill_container",
+                              "height": 4,
+                              "fill": "$bg-inset",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "LPjwF",
+                                  "name": "CAMBIO Fill",
+                                  "width": 644,
+                                  "height": "fill_container",
+                                  "fill": "$ok"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "QkM6A",
+                          "name": "SUSPENSAO Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "k3HhgG",
+                              "name": "SUSPENSAO Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "okno3",
+                                  "name": "SUSPENSAO Label",
+                                  "fill": "$text-secondary",
+                                  "content": "SUSPENSAO",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 0.5
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "phJ52",
+                                  "name": "SUSPENSAO Val",
+                                  "fill": "$ok",
+                                  "content": "85%",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "aAPrW",
+                              "name": "SUSPENSAO Track",
+                              "width": "fill_container",
+                              "height": 4,
+                              "fill": "$bg-inset",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Mp8nW",
+                                  "name": "SUSPENSAO Fill",
+                                  "width": 595,
+                                  "height": "fill_container",
+                                  "fill": "$ok"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sfV9i",
+                          "name": "FREIOS Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "aU6mZ",
+                              "name": "FREIOS Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "z9I3zV",
+                                  "name": "FREIOS Label",
+                                  "fill": "$text-secondary",
+                                  "content": "FREIOS",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 0.5
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "QwwPr",
+                                  "name": "FREIOS Val",
+                                  "fill": "$warn",
+                                  "content": "64%",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mZPfE",
+                              "name": "FREIOS Track",
+                              "width": "fill_container",
+                              "height": 4,
+                              "fill": "$bg-inset",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "LxpJ8",
+                                  "name": "FREIOS Fill",
+                                  "width": 448,
+                                  "height": "fill_container",
+                                  "fill": "$warn"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OmkG2",
+                          "name": "AERO / CHASSI Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "QV4ae",
+                              "name": "AERO / CHASSI Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "DHm5C",
+                                  "name": "AERO / CHASSI Label",
+                                  "fill": "$text-secondary",
+                                  "content": "AERO / CHASSI",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 0.5
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XErdp",
+                                  "name": "AERO / CHASSI Val",
+                                  "fill": "$ok",
+                                  "content": "88%",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mCKnA",
+                              "name": "AERO / CHASSI Track",
+                              "width": "fill_container",
+                              "height": 4,
+                              "fill": "$bg-inset",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "OoQGd",
+                                  "name": "AERO / CHASSI Fill",
+                                  "width": 616,
+                                  "height": "fill_container",
+                                  "fill": "$ok"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZhTao",
+                          "name": "ARREFECIMENTO Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "isBeo",
+                              "name": "ARREFECIMENTO Top",
+                              "width": "fill_container",
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "p1HqZ",
+                                  "name": "ARREFECIMENTO Label",
+                                  "fill": "$text-secondary",
+                                  "content": "ARREFECIMENTO",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal",
+                                  "letterSpacing": 0.5
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "UnFtV",
+                                  "name": "ARREFECIMENTO Val",
+                                  "fill": "$warn",
+                                  "content": "71%",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "noqLp",
+                              "name": "ARREFECIMENTO Track",
+                              "width": "fill_container",
+                              "height": 4,
+                              "fill": "$bg-inset",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "s2j6w",
+                                  "name": "ARREFECIMENTO Fill",
+                                  "width": 497,
+                                  "height": "fill_container",
+                                  "fill": "$warn"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Nmfqk",
+                          "name": "Panel Spacer",
+                          "width": "fill_container",
+                          "height": "fill_container"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "eJGVL",
+                          "name": "Alert",
+                          "width": "fill_container",
+                          "fill": "$bg-inset",
+                          "gap": 10,
+                          "padding": 12,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "b7NIU",
+                              "name": "Alert Bar",
+                              "width": 3,
+                              "height": 28,
+                              "fill": "$warn"
+                            },
+                            {
+                              "type": "text",
+                              "id": "OzVdK",
+                              "name": "Alert Tag",
+                              "fill": "$warn",
+                              "content": "AVISO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cLXFp",
+                              "name": "Alert Text",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Freios dianteiros a 64% - desgaste acelerado no ultimo stint. Revisar antes do GP.",
+                              "fontFamily": "$font-body",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "C94ihd",
+                      "name": "Right Column",
+                      "width": 420,
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "i44WM",
+                          "name": "Log Panel",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$bg-panel",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 20,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "N9TASr",
+                              "name": "Log Title",
+                              "fill": "$text-primary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "LOG DE EVENTOS",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nQUFK",
+                              "name": "Log Rule",
+                              "width": "fill_container",
+                              "height": 1,
+                              "fill": "$line"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qPlGr",
+                              "name": "Log D-12 Row",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "f97kdU",
+                                  "name": "Log Time D-12",
+                                  "fill": "$text-muted",
+                                  "content": "D-12",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Uwtqv",
+                                  "name": "Log Msg D-12",
+                                  "fill": "$text-secondary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Dyno pull #4 concluido - 782 cv @ 11.200 rpm (mapa agressivo).",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "L5neeA",
+                              "name": "Log D-12 Row",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "c3E7D",
+                                  "name": "Log Time D-12",
+                                  "fill": "$text-muted",
+                                  "content": "D-12",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "WkUre",
+                                  "name": "Log Msg D-12",
+                                  "fill": "$warn",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Aviso: detonacao leve detectada acima de 10.800 rpm / boost 2.8 bar.",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "aBFdS",
+                              "name": "Log D-11 Row",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "N1iLM",
+                                  "name": "Log Time D-11",
+                                  "fill": "$text-muted",
+                                  "content": "D-11",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "y28df",
+                                  "name": "Log Msg D-11",
+                                  "fill": "$accent",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "P&D: Pistao forjado Ti-Al iniciado (custo $120.000, 3 semanas).",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "QXBB0",
+                              "name": "Log D-10 Row",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "vwpX7",
+                                  "name": "Log Time D-10",
+                                  "fill": "$text-muted",
+                                  "content": "D-10",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "GwsuE",
+                                  "name": "Log Msg D-10",
+                                  "fill": "$text-secondary",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Contrato piloto #2 renovado - $180.000/temporada.",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "jJ2tR",
+                              "name": "Log D-09 Row",
+                              "width": "fill_container",
+                              "gap": 10,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Ui448",
+                                  "name": "Log Time D-09",
+                                  "fill": "$text-muted",
+                                  "content": "D-09",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "U8SAH",
+                                  "name": "Log Msg D-09",
+                                  "fill": "$danger",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Falha (dyno): bronzina #3 desgaste acelerado - torque de aperto -12% do spec.",
+                                  "fontFamily": "$font-body",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v6zQV",
+                          "name": "Actions Panel",
+                          "width": "fill_container",
+                          "fill": "$bg-panel",
+                          "layout": "vertical",
+                          "gap": 10,
+                          "padding": 20,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t09xD",
+                              "name": "Actions Title",
+                              "fill": "$text-primary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "ACOES RAPIDAS",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "frame",
+                              "id": "CILuT",
+                              "name": "IR PARA OFICINA Btn",
+                              "width": "fill_container",
+                              "fill": "$accent",
+                              "padding": [
+                                12,
+                                14
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "j4DNO0",
+                                  "name": "IR PARA OFICINA Text",
+                                  "fill": "#0E1114",
+                                  "content": "IR PARA OFICINA",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 11,
+                                  "fontWeight": "700",
+                                  "letterSpacing": 1
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Y4FDT3",
+                              "name": "RODAR DYNO Btn",
+                              "width": "fill_container",
+                              "fill": "$bg-panel-2",
+                              "padding": [
+                                12,
+                                14
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "KmeAs",
+                                  "name": "RODAR DYNO Text",
+                                  "fill": "$text-primary",
+                                  "content": "RODAR DYNO",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 11,
+                                  "fontWeight": "700",
+                                  "letterSpacing": 1
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Fih1T",
+                              "name": "AVANCAR SEMANA Btn",
+                              "width": "fill_container",
+                              "fill": "$bg-panel-2",
+                              "padding": [
+                                12,
+                                14
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "CHtr2",
+                                  "name": "AVANCAR SEMANA Text",
+                                  "fill": "$text-primary",
+                                  "content": "AVANCAR SEMANA",
+                                  "fontFamily": "$font-heading",
+                                  "fontSize": 11,
+                                  "fontWeight": "700",
+                                  "letterSpacing": 1
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nhWsb",
+          "x": 1520,
+          "y": 0,
+          "name": "Oficina Screen",
+          "clip": true,
+          "width": 1440,
+          "height": 900,
+          "fill": "$bg",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Z09ltq",
+              "name": "Sidebar",
+              "width": 220,
+              "height": "fill_container",
+              "fill": "$bg-panel",
+              "layout": "vertical",
+              "gap": 6,
+              "padding": [
+                24,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WfPCr",
+                  "name": "Brand",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "RACING\nFORGE",
+                  "lineHeight": 0.95,
+                  "fontFamily": "$font-heading",
+                  "fontSize": 28,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "wR0u8",
+                  "name": "Season Tag",
+                  "fill": "$accent",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "TEMPORADA 1985 // GESTAO",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "DufoQ",
+                  "name": "Brand Rule",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$line"
+                },
+                {
+                  "type": "frame",
+                  "id": "dbk8u",
+                  "name": "HQ Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "i9wbcd",
+                      "name": "HQ Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "j7YBcp",
+                      "name": "HQ Idx",
+                      "fill": "$text-muted",
+                      "content": "01",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "l4rDJR",
+                      "name": "HQ Lbl",
+                      "fill": "$text-secondary",
+                      "content": "HQ",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lG0cN",
+                  "name": "Oficina Nav",
+                  "width": "fill_container",
+                  "fill": "$bg-panel-2",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "D2CXws",
+                      "name": "Oficina Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "$accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u9GjmB",
+                      "name": "Oficina Idx",
+                      "fill": "$accent",
+                      "content": "02",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RmEbS",
+                      "name": "Oficina Lbl",
+                      "fill": "$text-primary",
+                      "content": "OFICINA",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "700",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZxPYu",
+                  "name": "Dyno Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WMAwj",
+                      "name": "Dyno Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mObSD",
+                      "name": "Dyno Idx",
+                      "fill": "$text-muted",
+                      "content": "03",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JMS0C",
+                      "name": "Dyno Lbl",
+                      "fill": "$text-secondary",
+                      "content": "DYNO",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HVxXl",
+                  "name": "P&D Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GiZkd",
+                      "name": "P&D Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ca0Md",
+                      "name": "P&D Idx",
+                      "fill": "$text-muted",
+                      "content": "04",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qvUYy",
+                      "name": "P&D Lbl",
+                      "fill": "$text-secondary",
+                      "content": "P&D",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QmWj0",
+                  "name": "Equipe Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "x2xy3K",
+                      "name": "Equipe Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IQR9r",
+                      "name": "Equipe Idx",
+                      "fill": "$text-muted",
+                      "content": "05",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ymQmN",
+                      "name": "Equipe Lbl",
+                      "fill": "$text-secondary",
+                      "content": "EQUIPE",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eFBzV",
+                  "name": "Corrida Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CSK0w",
+                      "name": "Corrida Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "q5UhWH",
+                      "name": "Corrida Idx",
+                      "fill": "$text-muted",
+                      "content": "06",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "X9ibnh",
+                      "name": "Corrida Lbl",
+                      "fill": "$text-secondary",
+                      "content": "CORRIDA",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h64f3Z",
+                  "name": "Campeonato Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wxeTr",
+                      "name": "Campeonato Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FtUdf",
+                      "name": "Campeonato Idx",
+                      "fill": "$text-muted",
+                      "content": "07",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "y8kNH",
+                      "name": "Campeonato Lbl",
+                      "fill": "$text-secondary",
+                      "content": "CAMPEONATO",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lQNwb",
+                  "name": "Sidebar Spacer",
+                  "width": "fill_container",
+                  "height": "fill_container"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "PTHpI",
+              "name": "Divider",
+              "width": 1,
+              "height": "fill_container",
+              "fill": "$line"
+            },
+            {
+              "type": "frame",
+              "id": "DFMEq",
+              "name": "Main",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "O6Lqi",
+                  "name": "Header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y0kLw",
+                      "name": "Header Left",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "R6SzHN",
+                          "name": "Eyebrow",
+                          "fill": "$accent",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "MONTAGEM E AJUSTE DO MOTOR",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "oM35O",
+                          "name": "Title",
+                          "fill": "$text-primary",
+                          "content": "OFICINA",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ENgCK",
+                  "name": "Body",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Q7H1y",
+                      "name": "Engine Config Panel",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "bWiqq",
+                          "name": "Panel Title",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "CONFIGURACAO DO MOTOR",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "m0ydmm",
+                          "name": "Rule",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$line"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "c0UmQe",
+                          "name": "ASPIRACAO Row",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "se75p",
+                              "name": "ASPIRACAO L",
+                              "fill": "$text-secondary",
+                              "content": "ASPIRACAO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nAIWi",
+                              "name": "ASPIRACAO Val Box",
+                              "fill": "$bg-inset",
+                              "padding": [
+                                6,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "eZ7tf",
+                                  "name": "ASPIRACAO V",
+                                  "fill": "$accent",
+                                  "content": "1.5L TURBO",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "W3N3zC",
+                          "name": "CILINDROS Row",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "XdbOJ",
+                              "name": "CILINDROS L",
+                              "fill": "$text-secondary",
+                              "content": "CILINDROS",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FFsaI",
+                              "name": "CILINDROS Val Box",
+                              "fill": "$bg-inset",
+                              "padding": [
+                                6,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "GWNqy",
+                                  "name": "CILINDROS V",
+                                  "fill": "$accent",
+                                  "content": "V6",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yQKCy",
+                          "name": "CILINDRADA Row",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SOpPl",
+                              "name": "CILINDRADA L",
+                              "fill": "$text-secondary",
+                              "content": "CILINDRADA",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "lc7fG",
+                              "name": "CILINDRADA Val Box",
+                              "fill": "$bg-inset",
+                              "padding": [
+                                6,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "M7X4s",
+                                  "name": "CILINDRADA V",
+                                  "fill": "$accent",
+                                  "content": "1.492 cc",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "p7sKn",
+                          "name": "DIAMETRO x CURSO Row",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "N1e48",
+                              "name": "DIAMETRO x CURSO L",
+                              "fill": "$text-secondary",
+                              "content": "DIAMETRO x CURSO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "osp3m",
+                              "name": "DIAMETRO x CURSO Val Box",
+                              "fill": "$bg-inset",
+                              "padding": [
+                                6,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "IaHyO",
+                                  "name": "DIAMETRO x CURSO V",
+                                  "fill": "$accent",
+                                  "content": "80.0 x 49.4 mm",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "S4rb6U",
+                          "name": "COMPRESSAO Row",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wBklZ",
+                              "name": "COMPRESSAO L",
+                              "fill": "$text-secondary",
+                              "content": "COMPRESSAO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Vmkqc",
+                              "name": "COMPRESSAO Val Box",
+                              "fill": "$bg-inset",
+                              "padding": [
+                                6,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "EMEdg",
+                                  "name": "COMPRESSAO V",
+                                  "fill": "$accent",
+                                  "content": "7.0 : 1",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 11,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "cigv5",
+                          "name": "Spacer",
+                          "width": "fill_container",
+                          "height": "fill_container"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gDQZp",
+                          "name": "Engine Schematic",
+                          "width": "fill_container",
+                          "height": 280,
+                          "fill": "$bg-inset",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZE3Fc",
+                              "name": "Schematic Title",
+                              "fill": "$text-muted",
+                              "content": "ESQUEMA DO MOTOR",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal",
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "Ehtdn",
+                              "name": "Schematic Sub",
+                              "fill": "#3A444D",
+                              "content": "[ vista explodida / selecao de peca ]",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EuRmT",
+                      "name": "Parts Panel",
+                      "width": 420,
+                      "height": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "D3jw0v",
+                          "name": "Panel Title",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "PECAS (MONTAGEM)",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "HAgZW",
+                          "name": "Rule",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$line"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y1vpS",
+                          "name": "Bloco Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TKDYL",
+                              "name": "Bloco Name",
+                              "fill": "$text-secondary",
+                              "content": "Bloco",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "TEsyE",
+                              "name": "Bloco St",
+                              "fill": "$ok",
+                              "content": "OK",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bXeA3",
+                          "name": "Virabrequim Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZHdPq",
+                              "name": "Virabrequim Name",
+                              "fill": "$text-secondary",
+                              "content": "Virabrequim",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "J8tWN4",
+                              "name": "Virabrequim St",
+                              "fill": "$ok",
+                              "content": "OK",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AaSfe",
+                          "name": "Bronzinas Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TJ4JS",
+                              "name": "Bronzinas Name",
+                              "fill": "$text-secondary",
+                              "content": "Bronzinas",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "IaEXn",
+                              "name": "Bronzinas St",
+                              "fill": "$warn",
+                              "content": "ALERTA",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "aB88J",
+                          "name": "Bielas Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "FPjws",
+                              "name": "Bielas Name",
+                              "fill": "$text-secondary",
+                              "content": "Bielas",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "LLDyQ",
+                              "name": "Bielas St",
+                              "fill": "$ok",
+                              "content": "OK",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t7WQ0u",
+                          "name": "Pistoes/Aneis Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gqCWo",
+                              "name": "Pistoes/Aneis Name",
+                              "fill": "$text-secondary",
+                              "content": "Pistoes/Aneis",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Sc2e5",
+                              "name": "Pistoes/Aneis St",
+                              "fill": "$ok",
+                              "content": "OK",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "U8lDJh",
+                          "name": "Cabecote Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "E2FtXW",
+                              "name": "Cabecote Name",
+                              "fill": "$text-secondary",
+                              "content": "Cabecote",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "g73vA",
+                              "name": "Cabecote St",
+                              "fill": "$text-muted",
+                              "content": "-",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "teyV4",
+                          "name": "Comando/Valvulas Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "b8cVE",
+                              "name": "Comando/Valvulas Name",
+                              "fill": "$text-secondary",
+                              "content": "Comando/Valvulas",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "C9XaOk",
+                              "name": "Comando/Valvulas St",
+                              "fill": "$text-muted",
+                              "content": "-",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MeaWy",
+                          "name": "Turbo/Wastegate Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lQhQw",
+                              "name": "Turbo/Wastegate Name",
+                              "fill": "$text-secondary",
+                              "content": "Turbo/Wastegate",
+                              "fontFamily": "$font-body",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "svMPE",
+                              "name": "Turbo/Wastegate St",
+                              "fill": "$text-muted",
+                              "content": "-",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Uqhrc",
+                      "name": "Adjust Panel",
+                      "width": 360,
+                      "height": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "i94yut",
+                          "name": "Panel Title",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "AJUSTE: BRONZINAS",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yC9Wf",
+                          "name": "Rule",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$line"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v9i69N",
+                          "name": "Torque aperto Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aBCFJ",
+                              "name": "Torque aperto L",
+                              "fill": "$text-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Torque aperto",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ahM7a",
+                              "name": "Torque aperto Box",
+                              "width": "fill_container",
+                              "fill": "$bg-inset",
+                              "padding": [
+                                10,
+                                12
+                              ],
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Dl0oZ",
+                                  "name": "Torque aperto V",
+                                  "fill": "$text-primary",
+                                  "content": "65 Nm",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "bpyV1",
+                                  "name": "Torque aperto Spec",
+                                  "fill": "$text-muted",
+                                  "content": "55-70 Nm",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "MVW5B",
+                          "name": "Folga bronzina Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "P7GU4j",
+                              "name": "Folga bronzina L",
+                              "fill": "$text-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Folga bronzina",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "v5hMVh",
+                              "name": "Folga bronzina Box",
+                              "width": "fill_container",
+                              "fill": "$bg-inset",
+                              "padding": [
+                                10,
+                                12
+                              ],
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "tMnKz",
+                                  "name": "Folga bronzina V",
+                                  "fill": "$text-primary",
+                                  "content": "0.045 mm",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "tFDaP",
+                                  "name": "Folga bronzina Spec",
+                                  "fill": "$text-muted",
+                                  "content": "0.030-0.060 mm",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "El6t9",
+                          "name": "Lubrificacao Row",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KJfe6",
+                              "name": "Lubrificacao L",
+                              "fill": "$text-muted",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Lubrificacao",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "f1ZnR0",
+                              "name": "Lubrificacao Box",
+                              "width": "fill_container",
+                              "fill": "$bg-inset",
+                              "padding": [
+                                10,
+                                12
+                              ],
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "cazNY",
+                                  "name": "Lubrificacao V",
+                                  "fill": "$text-primary",
+                                  "content": "5W-40",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 13,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "QgU2J",
+                                  "name": "Lubrificacao Spec",
+                                  "fill": "$text-muted",
+                                  "content": "espec.",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ON2da",
+                          "name": "Spacer",
+                          "width": "fill_container",
+                          "height": "fill_container"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "d3tyL8",
+                          "name": "Warn",
+                          "width": "fill_container",
+                          "fill": "$bg-inset",
+                          "gap": 8,
+                          "padding": 10,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "o047n",
+                              "name": "Warn Bar",
+                              "width": 3,
+                              "height": 24,
+                              "fill": "$warn"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xpVIo",
+                              "name": "Warn Text",
+                              "fill": "$warn",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Fora da tolerancia gera desgaste acelerado (deterministico).",
+                              "fontFamily": "$font-body",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WGgbD",
+                          "name": "Apply Btn",
+                          "width": "fill_container",
+                          "fill": "$accent",
+                          "padding": [
+                            12,
+                            14
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DYT4W",
+                              "name": "Apply Text",
+                              "fill": "#0E1114",
+                              "content": "APLICAR AJUSTE",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 11,
+                              "fontWeight": "700",
+                              "letterSpacing": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "oDeIP",
+          "x": 3040,
+          "y": 0,
+          "name": "Dyno Screen",
+          "clip": true,
+          "width": 1440,
+          "height": 900,
+          "fill": "$bg",
+          "children": [
+            {
+              "type": "frame",
+              "id": "dj9SD",
+              "name": "Sidebar",
+              "width": 220,
+              "height": "fill_container",
+              "fill": "$bg-panel",
+              "layout": "vertical",
+              "gap": 6,
+              "padding": [
+                24,
+                20
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "FqAfF",
+                  "name": "Brand",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "RACING\nFORGE",
+                  "lineHeight": 0.95,
+                  "fontFamily": "$font-heading",
+                  "fontSize": 28,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "J9f2x6",
+                  "name": "Season Tag",
+                  "fill": "$accent",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "TEMPORADA 1985 // GESTAO",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "aYfkt",
+                  "name": "Brand Rule",
+                  "width": "fill_container",
+                  "height": 1,
+                  "fill": "$line"
+                },
+                {
+                  "type": "frame",
+                  "id": "Wxc9d",
+                  "name": "HQ Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GyRlX",
+                      "name": "HQ Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "u5e4M",
+                      "name": "HQ Idx",
+                      "fill": "$text-muted",
+                      "content": "01",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hkANr",
+                      "name": "HQ Lbl",
+                      "fill": "$text-secondary",
+                      "content": "HQ",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "x69ca",
+                  "name": "Oficina Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "PdVSv",
+                      "name": "Oficina Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "F9AlV",
+                      "name": "Oficina Idx",
+                      "fill": "$text-muted",
+                      "content": "02",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mAVi6",
+                      "name": "Oficina Lbl",
+                      "fill": "$text-secondary",
+                      "content": "OFICINA",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dTxG6",
+                  "name": "Dyno Nav",
+                  "width": "fill_container",
+                  "fill": "$bg-panel-2",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Hgm9j",
+                      "name": "Dyno Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "$accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "j9gtO",
+                      "name": "Dyno Idx",
+                      "fill": "$accent",
+                      "content": "03",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LLxVC",
+                      "name": "Dyno Lbl",
+                      "fill": "$text-primary",
+                      "content": "DYNO",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "700",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "F4kfo",
+                  "name": "P&D Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "WCTRN",
+                      "name": "P&D Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "emndU",
+                      "name": "P&D Idx",
+                      "fill": "$text-muted",
+                      "content": "04",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "g7Ayu",
+                      "name": "P&D Lbl",
+                      "fill": "$text-secondary",
+                      "content": "P&D",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "K9q7s5",
+                  "name": "Equipe Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Us5Ak",
+                      "name": "Equipe Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Urh6C",
+                      "name": "Equipe Idx",
+                      "fill": "$text-muted",
+                      "content": "05",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qNOZZ",
+                      "name": "Equipe Lbl",
+                      "fill": "$text-secondary",
+                      "content": "EQUIPE",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JbHdh",
+                  "name": "Corrida Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pOEoA",
+                      "name": "Corrida Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uxB22",
+                      "name": "Corrida Idx",
+                      "fill": "$text-muted",
+                      "content": "06",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AMUOr",
+                      "name": "Corrida Lbl",
+                      "fill": "$text-secondary",
+                      "content": "CORRIDA",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "S03Wbl",
+                  "name": "Campeonato Nav",
+                  "width": "fill_container",
+                  "fill": "#00000000",
+                  "gap": 10,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jRaf1",
+                      "name": "Campeonato Bar",
+                      "width": 2,
+                      "height": 16,
+                      "fill": "#00000000"
+                    },
+                    {
+                      "type": "text",
+                      "id": "y7SuSA",
+                      "name": "Campeonato Idx",
+                      "fill": "$text-muted",
+                      "content": "07",
+                      "fontFamily": "$font-mono",
+                      "fontSize": 10,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "P0atm0",
+                      "name": "Campeonato Lbl",
+                      "fill": "$text-secondary",
+                      "content": "CAMPEONATO",
+                      "fontFamily": "$font-heading",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MP8ql",
+                  "name": "Sidebar Spacer",
+                  "width": "fill_container",
+                  "height": "fill_container"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "w6XD9U",
+              "name": "Divider",
+              "width": 1,
+              "height": "fill_container",
+              "fill": "$line"
+            },
+            {
+              "type": "frame",
+              "id": "qaKRZ",
+              "name": "Main",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 28,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ctohg",
+                  "name": "Header",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VjJIt",
+                      "name": "Header Left",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "y65M8",
+                          "name": "Eyebrow",
+                          "fill": "$accent",
+                          "textGrowth": "fixed-width",
+                          "width": 400,
+                          "content": "TESTE E VALIDACAO DO MOTOR",
+                          "fontFamily": "$font-mono",
+                          "fontSize": 10,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "text",
+                          "id": "WsTvp",
+                          "name": "Title",
+                          "fill": "$text-primary",
+                          "content": "DINAMOMETRO",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 36,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "n2s1e",
+                      "name": "Header Actions",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "f9rgP8",
+                          "name": "PULL Btn",
+                          "fill": "$accent",
+                          "padding": [
+                            10,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ht4Dm",
+                              "name": "PULL T",
+                              "fill": "#0E1114",
+                              "content": "PULL",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZXHfn",
+                          "name": "SUSTENTADO Btn",
+                          "fill": "$bg-panel",
+                          "padding": [
+                            10,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rPQ6A",
+                              "name": "SUSTENTADO T",
+                              "fill": "$text-secondary",
+                              "content": "SUSTENTADO",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 1
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rEJ7g",
+                          "name": "CONFIABILIDADE Btn",
+                          "fill": "$bg-panel",
+                          "padding": [
+                            10,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "UOwtm",
+                              "name": "CONFIABILIDADE T",
+                              "fill": "$text-secondary",
+                              "content": "CONFIABILIDADE",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 10,
+                              "fontWeight": "700",
+                              "letterSpacing": 1
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "O0JPif",
+                  "name": "Body",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TX2Pl",
+                      "name": "Chart Panel",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gUZLj",
+                          "name": "Chart Header",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "e6pmP",
+                              "name": "Chart Title",
+                              "fill": "$text-primary",
+                              "content": "CURVA DE POTENCIA / TORQUE",
+                              "fontFamily": "$font-heading",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "clK5C",
+                              "name": "Chart Ref",
+                              "fill": "$text-muted",
+                              "content": "PULL #4 - MAPA AGRESSIVO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pXuEj",
+                          "name": "Rule",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$line"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "O4Qovi",
+                          "name": "Chart Area",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "fill": "$bg-inset",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "YGYtw",
+                              "name": "Chart Placeholder",
+                              "fill": "$text-muted",
+                              "content": "[ GRAFICO HP x RPM / TORQUE x RPM ]",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 11,
+                              "fontWeight": "normal",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "O6PkLX",
+                              "name": "Chart Note",
+                              "fill": "#3A444D",
+                              "content": "Renderizado em Canvas/SVG no app (dinamico)",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RqM2W",
+                          "name": "Legend",
+                          "gap": 20,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "U1MGB",
+                              "name": "POTENCIA (cv) Leg",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "RheSd",
+                                  "name": "POTENCIA (cv) Dot",
+                                  "width": 12,
+                                  "height": 3,
+                                  "fill": "$accent"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "XJLkb",
+                                  "name": "POTENCIA (cv) Txt",
+                                  "fill": "$text-secondary",
+                                  "content": "POTENCIA (cv)",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "h3UP97",
+                              "name": "TORQUE (Nm) Leg",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Msx3w",
+                                  "name": "TORQUE (Nm) Dot",
+                                  "width": 12,
+                                  "height": 3,
+                                  "fill": "$warn"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "fdgmr",
+                                  "name": "TORQUE (Nm) Txt",
+                                  "fill": "$text-secondary",
+                                  "content": "TORQUE (Nm)",
+                                  "fontFamily": "$font-mono",
+                                  "fontSize": 9,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KGcJI",
+                      "name": "Readouts Panel",
+                      "width": 360,
+                      "height": "fill_container",
+                      "fill": "$bg-panel",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "R0oRM5",
+                          "name": "Readouts Title",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "LEITURAS",
+                          "fontFamily": "$font-heading",
+                          "fontSize": 14,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XyR5t",
+                          "name": "Rule",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$line"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t8wjn",
+                          "name": "POTENCIA MAX Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "R615NS",
+                              "name": "POTENCIA MAX L",
+                              "fill": "$text-muted",
+                              "content": "POTENCIA MAX",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "c37Lp",
+                              "name": "POTENCIA MAX V",
+                              "fill": "$accent",
+                              "content": "782 cv",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "QCvLs",
+                          "name": "TORQUE MAX Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lU5P2",
+                              "name": "TORQUE MAX L",
+                              "fill": "$text-muted",
+                              "content": "TORQUE MAX",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Z5TOu",
+                              "name": "TORQUE MAX V",
+                              "fill": "$text-primary",
+                              "content": "61.2 kgfm",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KFMH5",
+                          "name": "RPM PICO Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qfjOo",
+                              "name": "RPM PICO L",
+                              "fill": "$text-muted",
+                              "content": "RPM PICO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "f7GtC",
+                              "name": "RPM PICO V",
+                              "fill": "$text-primary",
+                              "content": "11.200",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "H4UnS",
+                          "name": "TEMP. OLEO Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "e37opN",
+                              "name": "TEMP. OLEO L",
+                              "fill": "$text-muted",
+                              "content": "TEMP. OLEO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "u0vjX2",
+                              "name": "TEMP. OLEO V",
+                              "fill": "$warn",
+                              "content": "112 C",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "i41KG",
+                          "name": "PRESSAO OLEO Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Tav3T",
+                              "name": "PRESSAO OLEO L",
+                              "fill": "$text-muted",
+                              "content": "PRESSAO OLEO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "hb7Pg",
+                              "name": "PRESSAO OLEO V",
+                              "fill": "$ok",
+                              "content": "4.2 bar",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yTmk6",
+                          "name": "BOOST MAX Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "fk216",
+                              "name": "BOOST MAX L",
+                              "fill": "$text-muted",
+                              "content": "BOOST MAX",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "akdIi",
+                              "name": "BOOST MAX V",
+                              "fill": "$warn",
+                              "content": "2.8 bar",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "C6dX6",
+                          "name": "AFR Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "eDTPy",
+                              "name": "AFR L",
+                              "fill": "$text-muted",
+                              "content": "AFR",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "sxfmt",
+                              "name": "AFR V",
+                              "fill": "$text-primary",
+                              "content": "11.8",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LR6jX",
+                          "name": "DETONACAO Row",
+                          "width": "fill_container",
+                          "padding": [
+                            8,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PY3qj",
+                              "name": "DETONACAO L",
+                              "fill": "$text-muted",
+                              "content": "DETONACAO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "qeQ2v",
+                              "name": "DETONACAO V",
+                              "fill": "$danger",
+                              "content": "LEVE",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WhhBu",
+                          "name": "Spacer",
+                          "width": "fill_container",
+                          "height": "fill_container"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "O2VSUt",
+                          "name": "Diag",
+                          "width": "fill_container",
+                          "fill": "$bg-inset",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": 12,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "I5vQh",
+                              "name": "Diag Tag",
+                              "fill": "$danger",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "DIAGNOSTICO",
+                              "fontFamily": "$font-mono",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "HVRjq",
+                              "name": "Diag Text",
+                              "fill": "$text-secondary",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Detonacao leve >10.800 rpm com boost 2.8 bar. Risco de dano ao pistao/anel se sustentado.",
+                              "fontFamily": "$font-body",
+                              "fontSize": 10,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg": {
+      "type": "color",
+      "value": "#0E1114"
+    },
+    "bg-panel": {
+      "type": "color",
+      "value": "#171B20"
+    },
+    "bg-panel-2": {
+      "type": "color",
+      "value": "#1E242B"
+    },
+    "bg-inset": {
+      "type": "color",
+      "value": "#11161A"
+    },
+    "line": {
+      "type": "color",
+      "value": "#2A323A"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#F2F5F7"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#9AA6B2"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#6C7782"
+    },
+    "accent": {
+      "type": "color",
+      "value": "#4A9FD8"
+    },
+    "ok": {
+      "type": "color",
+      "value": "#5FAF7A"
+    },
+    "warn": {
+      "type": "color",
+      "value": "#D9B24A"
+    },
+    "danger": {
+      "type": "color",
+      "value": "#D86A5A"
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Chakra Petch"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "IBM Plex Sans"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "IBM Plex Mono"
+    }
+  },
+  "fileToken": "e9ecc01a-69dc-45d2-a6e5-51ea12edd1bb"
+}

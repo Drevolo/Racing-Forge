@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "status": "seed",
+  "seasonYear": 1985,
+  "year": 1985,
+  "pointsTop6": [
+    9,
+    6,
+    4,
+    3,
+    2,
+    1
+  ],
+  "note": "Calendário MVP 1985 (16 rodadas genéricas, semente F5). O calendário congelado no SeasonState na criação é a verdade; este arquivo é só catálogo de entrada.",
+  "calendar": [
+    {
+      "roundNumber": 1,
+      "trackId": "circuito-atlantico",
+      "namePtBr": "Grande Prêmio do Atlântico"
+    },
+    {
+      "roundNumber": 2,
+      "trackId": "circuito-serra",
+      "namePtBr": "Grande Prêmio da Serra"
+    },
+    {
+      "roundNumber": 3,
+      "trackId": "circuito-porto",
+      "namePtBr": "Grande Prêmio do Porto"
+    },
+    {
+      "roundNumber": 4,
+      "trackId": "circuito-verde",
+      "namePtBr": "Grande Prêmio Verde"
+    },
+    {
+      "roundNumber": 5,
+      "trackId": "circuito-deserto",
+      "namePtBr": "Grande Prêmio do Deserto"
+    },
+    {
+      "roundNumber": 6,
+      "trackId": "circuito-norte",
+      "namePtBr": "Grande Prêmio do Norte"
+    },
+    {
+      "roundNumber": 7,
+      "trackId": "circuito-capital",
+      "namePtBr": "Grande Prêmio da Capital"
+    },
+    {
+      "roundNumber": 8,
+      "trackId": "circuito-litoral",
+      "namePtBr": "Grande Prêmio do Litoral"
+    },
+    {
+      "roundNumber": 9,
+      "trackId": "circuito-montanha",
+      "namePtBr": "Grande Prêmio da Montanha"
+    },
+    {
+      "roundNumber": 10,
+      "trackId": "circuito-vale",
+      "namePtBr": "Grande Prêmio do Vale"
+    },
+    {
+      "roundNumber": 11,
+      "trackId": "circuito-sul",
+      "namePtBr": "Grande Prêmio do Sul"
+    },
+    {
+      "roundNumber": 12,
+      "trackId": "circuito-central",
+      "namePtBr": "Grande Prêmio Central"
+    },
+    {
+      "roundNumber": 13,
+      "trackId": "circuito-floresta",
+      "namePtBr": "Grande Prêmio da Floresta"
+    },
+    {
+      "roundNumber": 14,
+      "trackId": "circuito-ilha",
+      "namePtBr": "Grande Prêmio da Ilha"
+    },
+    {
+      "roundNumber": 15,
+      "trackId": "circuito-planalto",
+      "namePtBr": "Grande Prêmio do Planalto"
+    },
+    {
+      "roundNumber": 16,
+      "trackId": "circuito-encerramento",
+      "namePtBr": "Grande Prêmio de Encerramento"
+    }
+  ],
+  "rounds": [
+    {
+      "roundNumber": 1,
+      "trackId": "circuito-atlantico",
+      "namePtBr": "Grande Prêmio do Atlântico"
+    },
+    {
+      "roundNumber": 2,
+      "trackId": "circuito-serra",
+      "namePtBr": "Grande Prêmio da Serra"
+    },
+    {
+      "roundNumber": 3,
+      "trackId": "circuito-porto",
+      "namePtBr": "Grande Prêmio do Porto"
+    },
+    {
+      "roundNumber": 4,
+      "trackId": "circuito-verde",
+      "namePtBr": "Grande Prêmio Verde"
+    },
+    {
+      "roundNumber": 5,
+      "trackId": "circuito-deserto",
+      "namePtBr": "Grande Prêmio do Deserto"
+    },
+    {
+      "roundNumber": 6,
+      "trackId": "circuito-norte",
+      "namePtBr": "Grande Prêmio do Norte"
+    },
+    {
+      "roundNumber": 7,
+      "trackId": "circuito-capital",
+      "namePtBr": "Grande Prêmio da Capital"
+    },
+    {
+      "roundNumber": 8,
+      "trackId": "circuito-litoral",
+      "namePtBr": "Grande Prêmio do Litoral"
+    },
+    {
+      "roundNumber": 9,
+      "trackId": "circuito-montanha",
+      "namePtBr": "Grande Prêmio da Montanha"
+    },
+    {
+      "roundNumber": 10,
+      "trackId": "circuito-vale",
+      "namePtBr": "Grande Prêmio do Vale"
+    },
+    {
+      "roundNumber": 11,
+      "trackId": "circuito-sul",
+      "namePtBr": "Grande Prêmio do Sul"
+    },
+    {
+      "roundNumber": 12,
+      "trackId": "circuito-central",
+      "namePtBr": "Grande Prêmio Central"
+    },
+    {
+      "roundNumber": 13,
+      "trackId": "circuito-floresta",
+      "namePtBr": "Grande Prêmio da Floresta"
+    },
+    {
+      "roundNumber": 14,
+      "trackId": "circuito-ilha",
+      "namePtBr": "Grande Prêmio da Ilha"
+    },
+    {
+      "roundNumber": 15,
+      "trackId": "circuito-planalto",
+      "namePtBr": "Grande Prêmio do Planalto"
+    },
+    {
+      "roundNumber": 16,
+      "trackId": "circuito-encerramento",
+      "namePtBr": "Grande Prêmio de Encerramento"
+    }
+  ],
+  "aiTeams": [
+    {
+      "teamId": "ai-team-aurora",
+      "namePtBr": "Equipe Aurora",
+      "driverIds": [
+        "ai-pilot-aurora-1",
+        "ai-pilot-aurora-2"
+      ]
+    },
+    {
+      "teamId": "ai-team-vetor",
+      "namePtBr": "Equipe Vetor",
+      "driverIds": [
+        "ai-pilot-vetor-1",
+        "ai-pilot-vetor-2"
+      ]
+    },
+    {
+      "teamId": "ai-team-montanha",
+      "namePtBr": "Equipe Montanha",
+      "driverIds": [
+        "ai-pilot-montanha-1",
+        "ai-pilot-montanha-2"
+      ]
+    },
+    {
+      "teamId": "ai-team-prisma",
+      "namePtBr": "Equipe Prisma",
+      "driverIds": [
+        "ai-pilot-prisma-1",
+        "ai-pilot-prisma-2"
+      ]
+    },
+    {
+      "teamId": "ai-team-horizonte",
+      "namePtBr": "Equipe Horizonte",
+      "driverIds": [
+        "ai-pilot-horizonte-1",
+        "ai-pilot-horizonte-2"
+      ]
+    },
+    {
+      "teamId": "ai-team-atlantica",
+      "namePtBr": "Equipe Atlântica",
+      "driverIds": [
+        "ai-pilot-atlantica-1",
+        "ai-pilot-atlantica-2"
+      ]
+    },
+    {
+      "teamId": "ai-team-vulcano",
+      "namePtBr": "Equipe Vulcano",
+      "driverIds": [
+        "ai-pilot-vulcano-1",
+        "ai-pilot-vulcano-2"
+      ]
+    },
+    {
+      "teamId": "ai-team-orion",
+      "namePtBr": "Equipe Órion",
+      "driverIds": [
+        "ai-pilot-orion-1",
+        "ai-pilot-orion-2"
+      ]
+    },
+    {
+      "teamId": "ai-team-ciclone",
+      "namePtBr": "Equipe Ciclone",
+      "driverIds": [
+        "ai-pilot-ciclone-1",
+        "ai-pilot-ciclone-2"
+      ]
+    }
+  ]
+}

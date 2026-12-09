@@ -1,0 +1,337 @@
+RACING FORGE — PLANO DE EXECUÇÃO
+=================================
+Status: PLANO SALVO (não executado)
+Data: 2026-12-09
+Workspace: C:\Users\Gabriel\Desktop\GitHub\Jogo de F1
+
+------------------------------------------------------------
+1) PRODUTO (DECISÕES TRAVADAS)
+------------------------------------------------------------
+- Nome: Racing Forge (sem ano no nome; a era pode evoluir depois).
+- Plataforma: Web (navegador), Vite + TypeScript + Canvas 2D (HTML/CSS para painéis).
+- Era/regras (temporada inicial): 1985.
+  - Motor à escolha: 1.5L TURBO ou 3.0L ASPIRADO.
+  - Configuração/cilindros/cilindrada definidos pelo jogador (dentro da era).
+  - Sem reabastecimento durante a corrida.
+  - Pontuação: 9-6-4-3-2-1 (top 6).
+  - Câmbio manual, eletrônica limitada.
+  - Nomes genéricos inspirados na era (sem licença oficial).
+- Modo: somente GESTÃO/ESTRATÉGIA (sem dirigir o carro).
+- Realismo determinístico (REGRA DE OURO): ZERO aleatoriedade em física, desgaste,
+  falhas e batidas. Mesmas entradas + mesmas decisões + mesmos ticks = mesmo resultado.
+  Nada quebra "por azar"; cada falha ocorre quando um LIMITE/CONDIÇÃO é atingido por
+  causa rastreável.
+  Log obrigatório: "o que quebrou / por quê / leitura que causou".
+- Design/UI: feito no pen.dev (MCP pencil), NÃO por gerador de imagem.
+  Gráficos dinâmicos (HP/torque/telemetria/timing) em Canvas/SVG no código.
+
+------------------------------------------------------------
+2) SISTEMAS (ESCOPO FUNCIONAL)
+------------------------------------------------------------
+MOTOR (OFICINA)
+- Montagem peça por peça: bloco, virabrequim, bronzinas, bielas, pistões, anéis,
+  cabeçote, junta, válvulas/molas, comando, admissão, escape, turbo/intercooler/
+  wastegate, óleo, arrefecimento, ignição/sensores.
+- Configuração: aspirado 3.0L ou turbo 1.5L, nº de cilindros, cilindrada (diâmetro x curso).
+
+AJUSTE REALISTA (ERA 1985)
+- Torque de aperto, folgas (bronzina/anel/pistão), compressão (pistão/junta/usinagem).
+- Perfil de comando (lift/duração), avanço/atraso do comando em GRAUS,
+  lobe center/cruzamento, folga de válvula (lash), pressão de mola.
+- Avanço de ignição, mistura/AFR, pressão de combustível.
+- Turbo (se 1.5T): pressão de boost, wastegate, tamanho/eficiência, intercooler, limite RPM.
+- Lubrificação/arrefecimento: óleo, radiador, dutos.
+- SEM VTEC (não é tecnologia de F1 de 1985).
+
+FALHA/DESGASTE (DETERMINÍSTICO)
+- Estado por peça: saúde, temperatura, pressão/carga, vibração, horas/ciclos,
+  dano_por_montagem.
+- Desgaste por tick por causa física: f(carga, RPM, temperatura, vibração, lubrificação,
+  atrito, tempo_fora_de_spec). Saúde só diminui conforme uso.
+- Quebra = condição atingida (não rolagem de dado):
+  - saúde <= 0 (fadiga/desgaste acumulado), OU
+  - limite excedido por tempo suficiente (ex.: pressão de óleo < mínimo por X s =>
+    bronzina funde; over-rev => dano de válvula; sobretemperatura contínua => junta queima).
+- Erro de montagem/ajuste: coloca fora de tolerância e ACELERA desgaste até a falha
+  (previsível e reproduzível).
+- Log de causa visível: "o que quebrou / por quê / qual leitura causou".
+- Exemplos:
+  - Torque de biela baixo => folga => batida/queda de pressão óleo => bronzina funde.
+  - Mistura pobre + avanço/boost alto => detonação/superaquecimento => pistão/anéis danificados.
+  - Potência alta sem arrefecimento => sobretemperatura => junta queima/cabeçote empena.
+  - Freio agressivo + refrigeração insuficiente + material no limite => fading => disco trinca.
+  - Carga aero/impacto acima do projetado + acerto/folga errada => fadiga => componente rompe.
+
+DINAMÔMETRO (DYNO)
+- Modos: pull de RPM, sustentado, teste de confiabilidade.
+- Leituras/gráficos: curva HP x RPM, torque x RPM, temp óleo/água, pressão de óleo,
+  AFR/detonação (indicador), vibração, consumo.
+- Diagnóstico de causa; permite salvar "mapa seguro" vs "mapa agressivo".
+
+CARRO/ESTRUTURA
+- Módulos: chassi, aero (asa dianteira/traseira/assoalho), suspensão, freios, câmbio,
+  arrefecimento. Nível, peso, desempenho, custo, tempo de fabricação.
+- Upgrades consomem dinheiro + tempo; afetam downforce, arrasto, refrigeração,
+  confiabilidade e velocidade de pit.
+- Desgaste/falha determinística (freio, suspensão, etc.).
+
+P&D (PESQUISA E DESENVOLVIMENTO)
+- Projetos com custo ($) + tempo (semanas), pré-requisitos, slots limitados.
+- Staff/instalações melhores reduzem tempo (não eliminam custo).
+- Ao concluir: desbloqueia peça/material/fabricação no catálogo para fabricar
+  (fabricar também custa $ + tempo).
+- Eixos (exemplos 1985-plausíveis):
+  - Materiais: alumínio forjado, aço forjado, titânio (bielas/válvulas),
+    magnésio (cárter/tampas), revestimentos (mancais), cerâmica térmica (turbina/escape).
+  - Fabricação: usinagem de precisão (tolerância menor), balanceamento, tratamento térmico,
+    alívio de peso.
+  - Eficiência/peças: pistão mais leve/reforçado, biela mais resistente, comando perfil
+    otimizado, turbina/compressor mais eficiente, intercooler melhor, radiador/óleo,
+    dutos de freio, compostos pastilha/disco, geometria de suspensão/asa.
+- Efeito determinístico: upgrade altera massa, limite_RPM/temperatura/pressão,
+  durabilidade/fadiga, atrito, fluxo/eficiência.
+
+EQUIPE & ECONOMIA
+- Staff: chefe de engenharia, mecânicos (qualidade/tempo de montagem e de pit),
+  estrategista, aero. Salários e nível.
+- Pilotos (2): ritmo, consistência, gestão de pneus, agressividade, feedback técnico,
+  moral, salário/contrato.
+- Custos fixos (por corrida/semana): salários, manutenção de fábrica/instalações,
+  transporte/logística, taxa base.
+- Custos variáveis: fabricar/comprar peças, P&D, upgrades de chassi, testes, substituição
+  por desgaste.
+- Receita: prêmio por resultado de corrida/campeonato (tabela inspirada em 1985, escalada)
+  + patrocinadores.
+- Saldo visível/projeção; ficar no vermelho limita fabricação/P&D.
+
+DANO/BATIDA (DETERMINÍSTICO)
+- Batida NÃO é sorte. Ocorre quando condição é atingida:
+  - falha mecânica por desgaste/limite (ex.: freio superaquece -> disco trinca -> sem freio);
+  - perda de controle por desgaste_pneu > limite + agressividade acima do grip permitido;
+  - aquaplanagem com pneu errado em chuva;
+  - exigência (ritmo/agressividade/condição) acima do atributo de consistência do piloto
+    de forma determinística (limiar calculado, SEM rolagem).
+- Mesma situação = mesmo desfecho.
+- Dano tem custo de reparo/reposição; chassi pode ser perda total se dano estrutural
+  passar do limite. Uma batida pode comprometer o orçamento do ano.
+- Log mostra causa (ex.: "batida: freio dianteiro esq. superaqueceu -> disco trincou
+  (saúde 0) -> perda de frenagem na curva X").
+
+CORRIDA (SOMENTE GESTÃO)
+- Simulação por ticks (grid). Volta = f(carro, motor, piloto, pneus, combustível/peso,
+  acerto, clima simples).
+- Estado dinâmico: desgaste pneus (composto/agressividade/pista), combustível restante,
+  temperatura motor/freio, saúde dos componentes.
+- Comandos por piloto:
+  - Ritmo: Ataque / Normal / Poupar / Lift&Coast.
+  - Modo motor: boost/mistura (alto ou conservador) — para turbo.
+  - Pit: escolha de pneu, reparo leve quando aplicável.
+  - SEM reabastecimento.
+- Interface: timing tower, gaps, mapa de desgaste/temperatura/combustível, alertas por
+  limite, log de eventos.
+- Fim de semana: treino (acerto) -> classificação (grid) -> corrida; pontos 1985.
+
+CAMPEONATO
+- Calendário, pontos 9-6-4-3-2-1, progressão de temporada, save/load.
+
+------------------------------------------------------------
+3) MATRIZ DE MODELOS POR FUNÇÃO (SOMENTE MODELOS DISPONÍVEIS NO OPENCODE)
+------------------------------------------------------------
+Modelos confirmados no provider opencode nesta sessão.
+GROK EXCLUÍDO (indisponível para o usuário).
+SEM gerador de imagem: UI/assets via pen.dev.
+Vídeo opcional só Seedance/Veo.
+
+Subagentes do harness: explore, general.
+
+CHAT (13): muse-ember-1.1-free, tinsel-alpha-free, subq-savant-1.4-free (beta),
+seaglass-alpha-free, tidepool-alpha-free, hy4-flash-free, iceman-free, flint-40b-free,
+deepseek-v4.1-flash-free, nemotron-3.5-super-vl-free (VL/visão),
+mimo-v2.6-flash-free, nemotron-3.5-lightning-free, big-pickle.
+IMAGEM (1, NÃO USAR): grok-imagine-image-2.0 (Grok indisponível para o usuário).
+VÍDEO (6): seedance-2.5, seedance-2.5-flash, grok-imagine-video-1.5,
+grok-imagine-video-1.5-lite, veo-3.1, veo-3.1-fast (Grok vídeo indisponível).
+DECISÃO (1): jev-1.13-free.
+
+FUNÇÃO: Orquestração & integração
+MODELO: opencode/muse-ember-1.1-free (sessão principal; variante #high)
+VAI FAZER: Quebrar tarefas, delegar a subagentes, integrar patches, resolver conflitos,
+garantir consistência com este plano, rodar/verificar build e testes.
+NÃO VAI FAZER: Não implementar física aleatória; não mudar era/regras/nome; não adicionar
+features fora do escopo; não usar modelo Grok.
+
+FUNÇÃO: Arquitetura da simulação determinística
+MODELO: subagente general com model "opencode/muse-ember-1.1-free#xhigh"
+VAI FAZER: Definir fórmulas/estruturas de dados de desgaste, térmica, torque/HP,
+falha por limite, batida determinística, economia/P&D; especificar invariantes de determinismo.
+NÃO VAI FAZER: Não escrever UI; não criar assets; não alterar regras de produto;
+não introduzir RNG na física/falha/batida.
+
+FUNÇÃO: Implementação core sim (engine/car/race/economia/P&D)
+MODELO: subagente general com model "opencode/muse-ember-1.1-free#high"
+VAI FAZER: Implementar src/sim/*, src/core/*, src/data/* conforme spec; cálculos
+determinísticos; logs de causa.
+NÃO VAI FAZER: Não alterar design visual; não tocar UI fora do contrato de dados;
+não usar RNG em falha/desgaste/batida; não adicionar reabastecimento ou direção do carro.
+
+FUNÇÃO: UI/Canvas (implementação front)
+MODELO: subagente general com model "opencode/seaglass-alpha-free#high"
+VAI FAZER: Implementar telas/componentes src/ui/* seguindo design do pen.dev; gráficos
+Canvas/SVG (HP/torque/telemetria/timing); binding com o estado.
+NÃO VAI FAZER: Não mudar fórmulas da simulação; não mudar regras de negócio; não inventar
+layout diferente do pen.dev; não adicionar features novas.
+
+FUNÇÃO: Boilerplate/scaffolding
+MODELO: subagente general com model "opencode/deepseek-v4.1-flash-free"
+VAI FAZER: Criar estrutura Vite/TS, configs, tipos, esqueleto de telas/rotas, stubs de dados JSON.
+NÃO VAI FAZER: Não implementar lógica de física/economia; não tomar decisões de design;
+não alterar specs.
+
+FUNÇÃO: Fórmulas numéricas/balanceamento (proposta)
+MODELO: subagente general com model "opencode/subq-savant-1.4-free#high" (beta)
+VAI FAZER: Propor fórmulas de torque/consumo/desgaste/custos e faixas de parâmetros;
+documentar unidades/limites.
+NÃO VAI FAZER: Não commitar direto sem revisão; não implementar UI; não usar RNG; não mudar
+regras de era. SEMPRE revisado pelo muse-ember-1.1-free antes de integrar.
+
+FUNÇÃO: Revisão de código / bugfix
+MODELO: subagente general com model "opencode/seaglass-alpha-free#high"
+VAI FAZER: Revisar patches do core, achar bugs de determinismo/estado, sugerir correções pontuais.
+NÃO VAI FAZER: Não reescrever arquitetura; não adicionar features; não alterar escopo.
+
+FUNÇÃO: Testes determinísticos
+MODELO: subagente general com model "opencode/deepseek-v4.1-flash-free"
+VAI FAZER: Criar testes (repetibilidade: mesma entrada=mesmo resultado; limites de falha;
+pontos/economia; custo de batida).
+NÃO VAI FAZER: Não alterar código de produção exceto ajuste mínimo para testabilidade aprovado;
+não "afrouxar" teste para passar.
+
+FUNÇÃO: Exploração de codebase/docs
+MODELO: subagente explore
+VAI FAZER: Localizar arquivos, padrões, pontos de integração; responder onde algo está.
+NÃO VAI FAZER: Não editar arquivos; não implementar; não opinar sobre produto.
+
+FUNÇÃO: Pesquisa web (regras 1985/dados de referência)
+FERRAMENTA: websearch/webfetch + síntese por opencode/muse-ember-1.1-free
+VAI FAZER: Coletar referência pública de regras/pontos/estrutura 1985; consolidar em src/data
+(genérico).
+NÃO VAI FAZER: Não copiar conteúdo licenciado/marcas; não "assistir" vídeo por URL;
+não inventar dado sem marcar como aproximação.
+
+FUNÇÃO: Análise de frames/screenshots (visão)
+MODELO: opencode/nemotron-3.5-super-vl-free (único VL)
+VAI FAZER: Analisar imagens/prints que o usuário fornecer (layout, HUD, mecânicas visíveis)
+para orientar o design/UI.
+NÃO VAI FAZER: Não acessar YouTube/Instagram por conta própria; não gerar código/UI final;
+não assumir conteúdo de vídeo não visto.
+
+FUNÇÃO: Design de UI/assets (telas, ícones, esquemáticos)
+FERRAMENTA: pen.dev (MCP pencil) operado pela sessão principal
+VAI FAZER: Criar design system e telas (HQ, Oficina, Dyno, P&D, Financeiro, Corrida,
+Campeonato), componentes e ícones/peças estáticos; exportar/servir de referência para
+implementação web.
+NÃO VAI FAZER: Não implementar simulação; não criar gráficos dinâmicos de runtime (isso é
+Canvas no código); não usar gerador de imagem Grok.
+
+FUNÇÃO: Copy/microtexto UX
+MODELO: opencode/mimo-v2.6-flash-free (ou opencode/nemotron-3.5-lightning-free)
+VAI FAZER: Escrever tooltips, alertas, mensagens de log de causa, labels (PT-BR) conforme
+telas definidas.
+NÃO VAI FAZER: Não mudar mecânicas/regras; não criar novas telas/fluxos; não alterar
+valores numéricos.
+
+FUNÇÃO: Classificação/triagem (opcional, playtest/bugs)
+MODELO: opencode/jev-1.13-free (via classify)
+VAI FAZER: Classificar feedback/bugs por tipo/severidade quando houver lista para triar.
+NÃO VAI FAZER: Não corrigir código; não decidir prioridade de produto sozinho.
+
+FUNÇÃO: Vídeo promo/devlog (opcional, só se pedido)
+MODELO: opencode/seedance-2.5 (qualidade) / opencode/seedance-2.5-flash (rascunho)
+via generate_video; fallback veo-3.1 / veo-3.1-fast.
+VAI FAZER: Gerar vídeo apenas quando explicitamente solicitado.
+NÃO VAI FAZER: Não usar Grok; não rodar automaticamente; não bloquear desenvolvimento.
+
+REGRAS DE USO DOS MODELOS
+- Subagentes rodam em background: lançar em paralelo só tarefas independentes; NUNCA dois
+  agentes editando o mesmo arquivo.
+- Tarefa crítica (simulação determinística): implementar com um modelo e revisar com outro
+  + testes de determinismo.
+- Visão: não dá para "assistir YouTube por URL"; usar frames/screenshots com o modelo VL.
+- generate_video: só quando solicitado/útil; assíncrono.
+- Grok (imagem/vídeo): INDISPONÍVEL — não usar.
+
+------------------------------------------------------------
+4) FASES DE EXECUÇÃO (MILESTONES)
+------------------------------------------------------------
+F0 — FUNDAÇÃO + DESIGN
+Entrega: Scaffold Vite+TS; estrutura src/core,data,sim,ui,tests; loop de tick fixo;
+save/load; roteamento. Design no pen.dev: design system + telas base (Oficina, Dyno, HQ).
+Modelos: deepseek-v4.1-flash-free (scaffold) + muse-ember-1.1-free#high (core) + pencil (design).
+Não entra: simulação física completa; corrida.
+
+F1 — OFICINA + MOTOR + AJUSTES
+Entrega: Config de motor (1.5T/3.0NA, cilindros, cilindrada); catálogo de peças; montagem
+por etapas; ajustes (torque/folgas/comando °/lash/ignição/AFR/boost etc.); dano_por_montagem;
+estado de peça.
+Modelos: muse-ember-1.1-free#high (impl) + subq-savant-1.4-free#high (fórmulas, revisado)
++ seaglass-alpha-free#high (UI).
+Não entra: dyno completo; P&D; corrida.
+
+F2 — DYNO DETERMINÍSTICO
+Entrega: Pull/sustentado/confiabilidade; curvas HP/torque; térmica/pressão/AFR/vibração/consumo;
+falha por limite + log de causa.
+Modelos: muse-ember-1.1-free#high (sim) + seaglass-alpha-free#high (gráficos)
++ deepseek-v4.1-flash-free (testes).
+Não entra: economia/corrida.
+
+F3 — CARRO + P&D + EQUIPE + ECONOMIA
+Entrega: Módulos de chassi/aero/freio/susp/câmbio; árvore P&D (custo+tempo, materiais);
+fabricação; staff/pilotos; orçamento/prêmios 1985; dano/batida com custo.
+Modelos: muse-ember-1.1-free#high (sistemas) + seaglass-alpha-free#high (UI)
++ mimo-v2.6-flash-free (copy).
+Não entra: sim de corrida completa.
+
+F4 — CORRIDA (GESTÃO) = MVP
+Entrega: Treino/quali/corrida; timing tower; comandos ritmo/boost-mistura/pit
+(sem reabastecimento); desgaste pneus/motor/freios/combustível; batida determinística;
+custo pós-corrida; pontos.
+Modelos: muse-ember-1.1-free#xhigh (núcleo corrida) + seaglass-alpha-free#high (HUD)
++ deepseek-v4.1-flash-free (testes).
+Não entra: multiplayer; 3D; dirigir.
+
+F5 — CAMPEONATO & POLIMENTO
+Entrega: Calendário, progressão, balanceamento, tutorial, SFX, acessibilidade, hardening de save.
+Modelos: muse-ember-1.1-free (balance) + seaglass-alpha-free (UI)
++ seedance-2.5 (vídeo opcional, só se pedido).
+Não entra: mudança de regras de era.
+
+MVP (pronto para jogar): F0-F4 concluídas.
+
+------------------------------------------------------------
+5) PROTOCOLO DE EXECUÇÃO E HANDOFF (CONTROLE)
+------------------------------------------------------------
+1. Orquestrador (muse-ember-1.1-free) abre a fase, define arquivos-alvo e contrato de dados (tipos).
+2. Design (pen.dev) primeiro para a tela da fase; UI implementa depois seguindo o design.
+3. Paralelo permitido: sim e ui em arquivos diferentes; testes em paralelo após contrato estável.
+   PROIBIDO: dois agentes no mesmo arquivo.
+4. Handoff por tarefa (formato): objetivo / arquivos permitidos / entradas-saídas esperadas / "não fazer".
+5. Gate de integração (orquestrador): revisa diff, roda build/testes, verifica determinismo
+   (mesmo estado+inputs => mesmo output), confirma log de causa para falhas.
+6. Nenhum modelo/subagente toma decisão de produto fora deste plano; em dúvida, bloquear e registrar.
+
+------------------------------------------------------------
+6) CRITÉRIOS DE ACEITE (TESTÁVEIS)
+------------------------------------------------------------
+[ ] Roda no navegador (build web local).
+[ ] 1985: 1.5T/3.0NA selecionável, cilindros/cilindrada configuráveis; sem reabastecimento;
+    pontos 9-6-4-3-2-1.
+[ ] Montagem peça a peça + ajustes realistas (incl. avanço de comando em ° e lash); sem VTEC.
+[ ] Determinismo: repetição idêntica => resultado idêntico (dyno, desgaste, falha, corrida, $).
+[ ] Falha/batida sempre com causa registrada (condição/limite/leitura); sem RNG.
+[ ] P&D consome $+tempo e desbloqueia peças/materiais com efeito real.
+[ ] Batida/dano gera custo que impacta orçamento da temporada.
+[ ] Corrida só gestão (ritmo/boost-mistura/pit) com desgaste visível.
+
+------------------------------------------------------------
+FIM DO PLANO (NÃO EXECUTADO)
+------------------------------------------------------------

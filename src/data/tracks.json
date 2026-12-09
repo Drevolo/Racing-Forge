@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 2,
+  "status": "seed",
+  "seasonYear": 1985,
+  "note": "Pistas genéricas referenciadas pelo calendário F5 (ids estáveis). Sets seca fixa; sem chuva no MVP.",
+  "tracks": [
+    {
+      "id": "circuito-atlantico",
+      "namePtBr": "Circuito do Atlântico",
+      "lapLengthM": 4600,
+      "laps": 18,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1564,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1748,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1288,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-serra",
+      "namePtBr": "Circuito da Serra",
+      "lapLengthM": 4900,
+      "laps": 19,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1666,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1862,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1372,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-porto",
+      "namePtBr": "Circuito do Porto",
+      "lapLengthM": 5200,
+      "laps": 20,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1768,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1976,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1456,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-verde",
+      "namePtBr": "Circuito Verde",
+      "lapLengthM": 5500,
+      "laps": 21,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1870,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 2090,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1540,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-deserto",
+      "namePtBr": "Circuito do Deserto",
+      "lapLengthM": 4600,
+      "laps": 22,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1564,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1748,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1288,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-norte",
+      "namePtBr": "Circuito do Norte",
+      "lapLengthM": 4900,
+      "laps": 18,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1666,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1862,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1372,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-capital",
+      "namePtBr": "Circuito da Capital",
+      "lapLengthM": 5200,
+      "laps": 19,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1768,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1976,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1456,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-litoral",
+      "namePtBr": "Circuito do Litoral",
+      "lapLengthM": 5500,
+      "laps": 20,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1870,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 2090,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1540,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-montanha",
+      "namePtBr": "Circuito da Montanha",
+      "lapLengthM": 4600,
+      "laps": 21,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1564,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1748,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1288,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-vale",
+      "namePtBr": "Circuito do Vale",
+      "lapLengthM": 4900,
+      "laps": 22,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1666,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1862,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1372,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-sul",
+      "namePtBr": "Circuito do Sul",
+      "lapLengthM": 5200,
+      "laps": 18,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1768,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1976,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1456,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-central",
+      "namePtBr": "Circuito Central",
+      "lapLengthM": 5500,
+      "laps": 19,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1870,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 2090,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1540,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-floresta",
+      "namePtBr": "Circuito da Floresta",
+      "lapLengthM": 4600,
+      "laps": 20,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1564,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1748,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1288,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-ilha",
+      "namePtBr": "Circuito da Ilha",
+      "lapLengthM": 4900,
+      "laps": 21,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1666,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1862,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1372,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-planalto",
+      "namePtBr": "Circuito do Planalto",
+      "lapLengthM": 5200,
+      "laps": 22,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1768,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 1976,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1456,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    },
+    {
+      "id": "circuito-encerramento",
+      "namePtBr": "Circuito de Encerramento",
+      "lapLengthM": 5500,
+      "laps": 18,
+      "surfaceFactor01": 1,
+      "weather": {
+        "id": "dry-fixed",
+        "ambientTemperatureC": 20,
+        "gripFactor01": 1,
+        "rainIntensity01": 0
+      },
+      "sectors": [
+        {
+          "index": 0,
+          "namePtBr": "Reta principal",
+          "lengthM": 1870,
+          "referenceSpeedMps": 78,
+          "engineLoad01": 0.55,
+          "gripDemand01": 0.2,
+          "brakeStress01": 0.7,
+          "tyreWearFactor01": 0.7,
+          "bumpFactor01": 0.2
+        },
+        {
+          "index": 1,
+          "namePtBr": "Curvas travadas",
+          "lengthM": 2090,
+          "referenceSpeedMps": 42,
+          "engineLoad01": 0.75,
+          "gripDemand01": 1.05,
+          "brakeStress01": 0.55,
+          "tyreWearFactor01": 1.2,
+          "bumpFactor01": 0.6
+        },
+        {
+          "index": 2,
+          "namePtBr": "Trecho rápido",
+          "lengthM": 1540,
+          "referenceSpeedMps": 68,
+          "engineLoad01": 0.85,
+          "gripDemand01": 0.75,
+          "brakeStress01": 0.35,
+          "tyreWearFactor01": 1,
+          "bumpFactor01": 0.4
+        }
+      ]
+    }
+  ]
+}
