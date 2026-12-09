@@ -33,9 +33,10 @@ export function renderHome(container: HTMLElement): void {
       </article>
 
       <article class="card">
-        <h3>P&amp;D</h3>
-        <p>Projetos de materiais e fabricação com custo e tempo.</p>
-        <span class="tag">Em breve</span>
+        <h3>P&amp;D e Fabricação</h3>
+        <p>Projetos, desbloqueios e fabricação com custo e tempo real (determinístico).</p>
+        <span class="tag">Fase F3</span>
+        <a class="card-link" href="#/equipe">Abrir equipe</a>
       </article>
 
       <article class="card">
