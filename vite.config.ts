@@ -3,8 +3,8 @@
 // Configuração base do Vite. Sem plugins de framework: o projeto é
 // Vite + TypeScript vanilla com Canvas 2D para gráficos.
 export default defineConfig({
-  // GitHub Pages serve em /<repo>/; local/dev usa raiz.
-  base: process.env.GITHUB_ACTIONS ? '/Racing-Forge/' : '/',
+  // './' funciona no GitHub Pages (project site) e localmente.
+  base: './',
   server: {
     port: 5173,
     strictPort: false,
