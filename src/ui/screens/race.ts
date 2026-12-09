@@ -927,14 +927,15 @@ export function renderRace(container: HTMLElement): void {
       <h2>Gestão por ticks — F4 MVP</h2>
       <p class="lead">
         Somente gestão/estratégia: sem dirigir. Corrida síncrona determinística de
-        ${RACE_GRID_SIZE} carros (2 do jogador + ${RACE_GRID_SIZE - 2} AI); sem reabastecimento;
+        ${RACE_GRID_SIZE} carros (2 do jogador + ${RACE_GRID_SIZE - 2} IA); sem reabastecimento;
         pit = troca de composto + reparo leve; pontos 9-6-4-3-2-1 para quem termina.
       </p>
     </div>
 
     <form class="panel garage-section" id="race-form" aria-label="Configuração e comandos da corrida">
       <h3>Comandos por piloto — carro ${PLAYER_CAR_INDEX}</h3>
-      <p class="hint">Controles aplicados ao carro do jogador (carIndex ${PLAYER_CAR_INDEX}); comandos iniciais no tick 0.</p>
+      <p class="hint" id="race-context"></p>
+      <p class="hint">Comandos iniciais aplicados no tick 0 para o carro ${PLAYER_CAR_INDEX}. O carro 1 do jogador usa setup base fixo (MVP).</p>
 
       <div class="dyno-setup-grid">
         ${renderField(
@@ -970,7 +971,7 @@ export function renderRace(container: HTMLElement): void {
 
       <div class="garage-toolbar">
         <button type="button" id="race-pit-button" data-race-pit aria-pressed="false">Solicitar pit</button>
-        <button type="button" id="race-run-button" class="garage-primary" data-race-run>Iniciar/Simular corrida</button>
+        <button type="button" id="race-run-button" class="garage-primary" data-race-run>Simular corrida</button>
       </div>
       <p class="hint">Pit (quando solicitado): troca de composto + reparo leve opcional; nunca combustível. Entra no próximo cruzamento de linha.</p>
     </form>
@@ -979,6 +980,18 @@ export function renderRace(container: HTMLElement): void {
       <p class="hint">Configure ritmo, modo motor, motor e pit; depois clique em “Iniciar/Simular corrida”.</p>
     </div>
   `;
+
+  const initialCtx = container.querySelector<HTMLElement>('#race-context');
+  if (initialCtx) {
+    const st0 = getGameState();
+    const nr0 = getNextRoundContext(st0.season);
+    const trackName0 = nr0
+      ? (((tracksJson as { tracks: RaceTrackDefinition[] }).tracks.find((t) => t.id === nr0.trackId)?.namePtBr) ?? nr0.trackId)
+      : (RACE_TRACK_COAST_SEED.namePtBr ?? RACE_TRACK_COAST_SEED.id);
+    initialCtx.textContent = nr0
+      ? `Próxima rodada: ${nr0.roundNumber}/${st0.season.calendar.length} · ${trackName0} · semana ${nr0.scheduledWeekIndex}. Simule e depois aplique o resultado.`
+      : `Simulação livre (temporada não iniciada ou sem rodada pendente) · pista ${trackName0} · semana economia ${st0.economy.weekIndex}.`;
+  }
 
   let pitRequested = false;
 
@@ -1019,6 +1032,16 @@ export function renderRace(container: HTMLElement): void {
         lastApplyMessage = null;
         resultEl.innerHTML = renderRaceResult(outcome.result);
         wireApplyResult(resultEl);
+
+        const ctx = container.querySelector<HTMLElement>('#race-context');
+        if (ctx) {
+          const st = getGameState();
+          const nr = getNextRoundContext(st.season);
+          const trackName = lastRaceResult.trackId;
+          const roundLabel = nr ? `Próxima rodada pendente: ${nr.roundNumber}/${st.season.calendar.length}` : 'Sem rodada pendente no campeonato';
+          ctx.textContent = `${roundLabel} · pista ${trackName} · rodada simulada ${lastRaceResult.round} · ticks ${lastRaceResult.totalTicksExecuted}. Resultado pronto para aplicação manual.`;
+        }
+        resultEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
       }
     } catch (err) {
       const message = err instanceof Error ? err.message : String(err);

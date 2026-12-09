@@ -116,6 +116,7 @@ export function createDefaultEngineSpec(layout: EngineLayout, id = 'engine-1'): 
     layout,
     configuration: 'inline',
     cylinders: 6,
+    // 92x69 = 2752cc (dentro do teto 3000cc e acima do mínimo competitivo 2700cc do MVP).
     boreMm: 92,
     strokeMm: 69,
     fuelType: 'race-gasoline-1985',

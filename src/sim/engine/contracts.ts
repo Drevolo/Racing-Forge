@@ -64,7 +64,7 @@ export interface BoreStrokeRangeMm {
 export const BORE_STROKE_RANGES_MM: Readonly<Record<EngineLayout, BoreStrokeRangeMm>> = {
   // TODO_BALANCEAMENTO: faixas de catálogo MVP 1985 (não são limites físicos absolutos).
   'turbo-1.5': { boreMinMm: 74, boreMaxMm: 90, strokeMinMm: 38, strokeMaxMm: 58 },
-  'na-3.0': { boreMinMm: 67, boreMaxMm: 92, strokeMinMm: 42, strokeMaxMm: 72 },
+  'na-3.0': { boreMinMm: 67, boreMaxMm: 92, strokeMinMm: 42, strokeMaxMm: 76 },
 } as const;
 
 export interface DisplacementLimitsCc {

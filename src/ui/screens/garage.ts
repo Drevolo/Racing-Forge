@@ -61,11 +61,6 @@ const LAYOUT_LABELS_PTBR: Record<EngineLayout, string> = {
   'na-3.0': '3.0L aspirado',
 };
 
-const CONFIGURATION_LABELS_PTBR: Record<EngineSpec['configuration'], string> = {
-  inline: 'Em linha',
-  v: 'Em V',
-};
-
 const SEVERITY_LABELS_PTBR: Record<ValidationSeverity, string> = {
   error: 'Erro',
   warning: 'Aviso',
@@ -413,10 +408,10 @@ function renderLayoutChooser(spec: EngineSpec): string {
       </p>
       <ul class="plain-list garage-spec-list">
         <li><span>Layout</span><span class="value">${escapeHtml(LAYOUT_LABELS_PTBR[spec.layout])}</span></li>
-        <li><span>Configuração</span><span class="value">${escapeHtml(CONFIGURATION_LABELS_PTBR[spec.configuration])}</span></li>
+        <li><span>Configuração</span><span class="value"></span></li>
         <li><span>Cilindros</span><span class="value">${spec.cylinders}</span></li>
-        <li><span>Bore × stroke</span><span class="value">${fmt(spec.boreMm, 0)} × ${fmt(spec.strokeMm, 0)} mm</span></li>
-        <li><span>Reabastecimento</span><span class="value">Não permitido</span></li>
+        <li><span>Bore x curso</span><span class="value"> x  mm</span></li>
+        <li><span>Reabastecimento</span><span class="value">Não permitido (regra 1985)</span></li>
       </ul>
       <div class="garage-toolbar">
         <button type="button" id="garage-rebuild" class="garage-primary">Remontar motor</button>
@@ -551,7 +546,7 @@ function renderSummaryInto(target: HTMLElement, spec: EngineSpec, validation: Va
   target.innerHTML = `
     <ul class="plain-list">
       <li><span>Layout</span><span class="value">${escapeHtml(LAYOUT_LABELS_PTBR[spec.layout])}</span></li>
-      <li><span>Configuração</span><span class="value">${escapeHtml(CONFIGURATION_LABELS_PTBR[spec.configuration])} · ${spec.cylinders} cilindros</span></li>
+        <li><span>Configuração</span><span class="value"></span></li>
       <li>
         <span>Cilindrada derivada</span>
         <span class="value">
@@ -560,7 +555,7 @@ function renderSummaryInto(target: HTMLElement, spec: EngineSpec, validation: Va
         </span>
       </li>
       <li><span>Cilindrada por cilindro</span><span class="value">${fmt(d.displacementPerCylinderCc, 1)} cc</span></li>
-      <li><span>Bore × stroke</span><span class="value">${fmt(spec.boreMm, 0)} × ${fmt(spec.strokeMm, 0)} mm</span></li>
+        <li><span>Bore x curso</span><span class="value"> x  mm</span></li>
       <li><span>Razão bore/stroke</span><span class="value">${fmt(d.boreStrokeRatio, 2)}</span></li>
       <li>
         <span>Compressão alvo vs. estimada</span>

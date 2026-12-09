@@ -53,9 +53,9 @@ export function renderHome(container: HTMLElement): void {
       </article>
     </div>
 
-    <div class="notice">
-      <strong>Fase F0 — fundação.</strong> Esta é a estrutura navegável do jogo.
-      Nenhuma simulação física, econômica ou de corrida está ativa ainda.
+        <div class="notice">
+      <strong>MVP jogável (F1–F5).</strong> Fluxo recomendado: Oficina → Dyno → Equipe &amp; Financeiro → Campeonato (iniciar temporada) → Corrida (simular e aplicar resultado) → Campeonato (fechar semana / avançar rodada).
+      Simulação determinística: sem RNG em física, desgaste, falhas e batidas.
     </div>
   `;
 }

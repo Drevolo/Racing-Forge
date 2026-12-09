@@ -494,7 +494,7 @@ function renderStatus(season: SeasonState, state: GameState): string {
       <div class="stat-row">
         <span class="stat">Ano <strong>${fmtInt(season.seasonYear)}</strong></span>
         <span class="stat">Rodada atual <strong>${fmtInt(currentRoundNumber(season))}</strong></span>
-        <span class="stat">Total de rodadas <strong>${fmtInt(total)}</strong></span>
+        <span class="stat">Total de rodadas <strong>${fmtInt(season.status === 'not-started' ? CHAMP_MVP_ROUNDS : total)}</strong></span>
         <span class="stat">Status <strong>${escapeHtml(SEASON_STATUS_LABELS_PTBR[season.status])}</strong></span>
       </div>
       <ul class="plain-list">
