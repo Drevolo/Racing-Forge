@@ -583,8 +583,8 @@ export interface DynoFailureEvent {
 
 /** BMEP bruta de referência a 1 bar abs de admissão, CR≈9, VE=1 (ver spec §6.3). */
 export const DYNO_BASE_GROSS_BMEP_BAR: Readonly<Record<EngineLayout, number>> = {
-  'na-3.0': 17.2, // TODO_BALANCEAMENTO F2
-  'turbo-1.5': 17.8, // TODO_BALANCEAMENTO F2 (boost multiplica via pressureFactor)
+  'na-3.0': 19.8, // TODO_BALANCEAMENTO F2 (calibração MVP: ~430-500hp alvo NA 3.0)
+  'turbo-1.5': 20.8, // TODO_BALANCEAMENTO F2 (calibração MVP: ~700-900hp alvo turbo 1.5 @~3.2bar)
 } as const;
 
 /** BSFC base (g/kWh) por layout. TODO_BALANCEAMENTO F2 */
