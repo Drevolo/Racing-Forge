@@ -1,62 +1,37 @@
-/** Tela HQ (quartel-general) — placeholder estrutural da fase F0. */
+﻿import { getGameState } from '../../core/state';
+
+/** Tela HQ (quartel-general). */
 export function renderHome(container: HTMLElement): void {
+  const state = getGameState();
+  const team = state.team.name.trim() || 'Nova Equipe';
+
   container.innerHTML = `
     <div class="screen-head">
       <p class="eyebrow">Temporada 1985</p>
       <h2>Quartel-general</h2>
-      <p class="lead">
-        Centro de comando da equipe. As áreas abaixo serão conectadas aos
-        sistemas de jogo nas próximas fases.
-      </p>
+      <p class="lead">Centro de comando da ${escapeHtml(team)}. Gerencie o carro, a equipe e a temporada.</p>
     </div>
 
     <div class="card-grid">
-      <article class="card">
-        <h3>Oficina</h3>
-        <p>Montagem do motor peça por peça e ajustes de época.</p>
-        <span class="tag">Fase F1</span>
-        <a class="card-link" href="#/oficina">Abrir oficina</a>
-      </article>
-
-      <article class="card">
-        <h3>Dinamômetro</h3>
-        <p>Curvas de HP/torque, térmica, pressão e diagnóstico de causa.</p>
-        <span class="tag">Fase F2</span>
-        <a class="card-link" href="#/dyno">Abrir dyno</a>
-      </article>
-
-      <article class="card">
-        <h3>Equipe &amp; Financeiro</h3>
-        <p>Staff, pilotos, orçamento, custos e receitas da temporada.</p>
-        <span class="tag">Fase F3</span>
-        <a class="card-link" href="#/equipe">Abrir equipe</a>
-      </article>
-
-      <article class="card">
-        <h3>P&amp;D e Fabricação</h3>
-        <p>Projetos, desbloqueios e fabricação com custo e tempo real (determinístico).</p>
-        <span class="tag">Fase F3</span>
-        <a class="card-link" href="#/equipe">Abrir equipe</a>
-      </article>
-
-      <article class="card">
-        <h3>Corrida</h3>
-        <p>Gestão por ticks: ritmo, boost/mistura e pit — sem reabastecimento.</p>
-        <span class="tag">Fase F4</span>
-        <a class="card-link" href="#/corrida">Abrir corrida</a>
-      </article>
-
-      <article class="card">
-        <h3>Campeonato</h3>
-        <p>Calendário, progressão de temporada e pontuação 9-6-4-3-2-1.</p>
-        <span class="tag">Fase F5</span>
-        <a class="card-link" href="#/campeonato">Abrir campeonato</a>
-      </article>
-    </div>
-
-        <div class="notice">
-      <strong>MVP jogável (F1–F5).</strong> Fluxo recomendado: Oficina → Dyno → Equipe &amp; Financeiro → Campeonato (iniciar temporada) → Corrida (simular e aplicar resultado) → Campeonato (fechar semana / avançar rodada).
-      Simulação determinística: sem RNG em física, desgaste, falhas e batidas.
+      ${card('Oficina', 'Montagem do motor peça por peça e ajustes de época.', '#/oficina', 'Abrir oficina')}
+      ${card('Dinamômetro', 'Curvas de potência e torque, térmica, pressão e diagnóstico de causa.', '#/dyno', 'Abrir dyno')}
+      ${card('Equipe &amp; Financeiro', 'Staff, pilotos, orçamento, custos e receitas da temporada.', '#/equipe', 'Abrir equipe')}
+      ${card('P&amp;D e Fabricação', 'Projetos, desbloqueios e fabricação com custo e prazo definidos.', '#/equipe', 'Abrir equipe')}
+      ${card('Corrida', 'Gestão por voltas: ritmo, modo de motor e pit — sem reabastecimento.', '#/corrida', 'Abrir corrida')}
+      ${card('Campeonato', 'Calendário, progressão de temporada e pontuação 9-6-4-3-2-1.', '#/campeonato', 'Abrir campeonato')}
     </div>
   `;
+}
+
+function card(title: string, desc: string, href: string, link: string): string {
+  return `<article class="card">
+        <h3>${title}</h3>
+        <p>${desc}</p>
+        <a class="card-link" href="${href}">${link}</a>
+      </article>`;
+}
+
+function escapeHtml(value: string): string {
+  const map: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  return value.replace(/[&<>"']/g, (ch) => map[ch] ?? ch);
 }

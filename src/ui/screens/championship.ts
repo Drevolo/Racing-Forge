@@ -591,7 +591,7 @@ function renderProgression(state: GameState): string {
         Aplicar resultado (<code>applyRaceResult</code>) + booking da rodada
         (<code>bookRaceEconomy</code> + <code>markRoundBooked</code>) integra
         economia F3; nesta tela: fechar semana / avançar rodada quando aplicável,
-        finalizar campeonato e book de prêmio. Fluxo manual MVP.
+        finalizar campeonato e book de prêmio. 
       </p>
 
       ${

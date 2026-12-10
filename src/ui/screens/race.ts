@@ -1,5 +1,5 @@
 /**
- * Tela Corrida (F4) — MVP determinístico de gestão/estratégia (somente gestão; sem dirigir).
+ * Tela Corrida — gestão de estratégia (sem dirigir).
  *
  * Monta uma `RaceConfig` simples e determinística (pista-semente `RACE_TRACK_COAST_SEED`;
  * 2 carros do jogador + 18 AI de catálogo; motor default seguro turbo 1.5L ou NA 3.0L
@@ -924,7 +924,7 @@ export function renderRace(container: HTMLElement): void {
   container.innerHTML = `
     <div class="screen-head">
       <p class="eyebrow">Corrida</p>
-      <h2>Gestão por ticks — F4 MVP</h2>
+      <h2>Gestão por ticks — </h2>
       <p class="lead">
         Somente gestão/estratégia: sem dirigir. Corrida síncrona determinística de
         ${RACE_GRID_SIZE} carros (2 do jogador + ${RACE_GRID_SIZE - 2} IA); sem reabastecimento;
@@ -935,7 +935,7 @@ export function renderRace(container: HTMLElement): void {
     <form class="panel garage-section" id="race-form" aria-label="Configuração e comandos da corrida">
       <h3>Comandos por piloto — carro ${PLAYER_CAR_INDEX}</h3>
       <p class="hint" id="race-context"></p>
-      <p class="hint">Comandos iniciais aplicados no tick 0 para o carro ${PLAYER_CAR_INDEX}. O carro 1 do jogador usa setup base fixo (MVP).</p>
+      <p class="hint">Comandos iniciais aplicados na largada para o carro ${PLAYER_CAR_INDEX}. O carro 1 do jogador usa setup base fixo.</p>
 
       <div class="dyno-setup-grid">
         ${renderField(

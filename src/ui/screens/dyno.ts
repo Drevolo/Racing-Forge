@@ -950,7 +950,7 @@ export function renderDyno(container: HTMLElement): void {
     } else if (mode === 'sustained') {
       target.innerHTML = `
         ${renderNumberField('holdRpm', 'Rotação sustentada (rpm)', sustainedValues.holdRpm, { min: R.testRpmMin, max: R.testRpmMax, step: 50, hint: `Faixa: ${R.testRpmMin}–${R.testRpmMax} rpm.` })}
-        ${renderNumberField('holdDurationTicks', 'Duração do hold (ticks)', sustainedValues.holdDurationTicks, { min: R.minHoldDurationTicks, step: 60, hint: `60 Hz · mínimo ${R.minHoldDurationTicks} ticks · ${fmt(DYNO_DEFAULT_SUSTAINED.holdDurationTicks / 60, 0)} s no default.` })}
+        ${renderNumberField('holdDurationTicks', 'Duração do hold (ticks)', sustainedValues.holdDurationTicks, { min: R.minHoldDurationTicks, step: 60, hint: `mínimo ${R.minHoldDurationTicks} ticks (${fmt(DYNO_DEFAULT_SUSTAINED.holdDurationTicks / 60, 0)} s no padrão).` })}
         <p class="hint dyno-span">Rampa: ${sustainedValues.rampTicks} ticks (default do contrato). Carga ajustada acima.</p>`;
     } else {
       target.innerHTML = `

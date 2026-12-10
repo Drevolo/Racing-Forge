@@ -1,5 +1,5 @@
 /**
- * Shell da aplicação (fase F0 - scaffold).
+ * Shell da aplicação.
  *
  * Monta o layout base (cabeçalho, navegação, área de tela, canvas e rodapé),
  * conecta o roteador por hash, o loop de tick fixo e o save/load em
@@ -44,7 +44,7 @@ const SHELL_HTML = `
       <span class="brand-mark" aria-hidden="true">RF</span>
       <div class="brand-text">
         <p class="brand-name">Racing Forge</p>
-        <p class="brand-sub">Gestão F1 1985 · MVP</p>
+        <p class="brand-sub">Gest?o F1 1985</p>
       </div>
     </div>
     <nav id="nav" class="app-nav" aria-label="Telas"></nav>
@@ -55,19 +55,17 @@ const SHELL_HTML = `
       <div id="screen" class="screen" aria-live="polite"></div>
       <aside class="viewport-panel">
         <div class="panel-title-row">
-          <h2 class="panel-title">Visualização</h2>
-          <span class="panel-badge">60 Hz</span>
+          <h2 class="panel-title">Visualiza??o</h2>
         </div>
         <canvas
           id="viewport"
           class="viewport"
           width="960"
           height="540"
-          aria-label="Área de visualização (placeholder)"
+          aria-label="?rea de visualiza??o"
         ></canvas>
         <p class="panel-hint">
-          O canvas fica reservado para as visualizações da simulação (telemetria,
-          gráficos e pistas) nas próximas fases.
+          Telemetria e gr?ficos da simula??o.
         </p>
       </aside>
     </section>
@@ -75,7 +73,7 @@ const SHELL_HTML = `
 
   <footer class="app-footer">
     <div class="footer-left">
-      <span id="tick-status" class="status-pill">Tick: 0</span>
+      <span id="tick-status" class="status-pill" hidden>Tick: 0</span>
       <span id="save-status" class="status-note" aria-live="polite"></span>
     </div>
     <div class="footer-actions">
@@ -89,13 +87,13 @@ const SHELL_HTML = `
 function queryRequired<T extends Element>(root: ParentNode, selector: string): T {
   const element = root.querySelector<T>(selector);
   if (!element) {
-    throw new Error(`Elemento obrigatório não encontrado: ${selector}`);
+    throw new Error(`Elemento obrigat?rio n?o encontrado: ${selector}`);
   }
   return element;
 }
 
 export function mountApp(root: HTMLElement): void {
-  // Carrega save local no store global (sem ciclo de módulo; state.ts não importa save.ts).
+  // Carrega save local no store global (sem ciclo de m?dulo; state.ts n?o importa save.ts).
   const existingSave = loadGame();
   if (existingSave) {
     setGameState(existingSave);
@@ -119,7 +117,7 @@ export function mountApp(root: HTMLElement): void {
   };
 
   const updateTickStatus = (): void => {
-    tickStatus.textContent = `Tick: ${getGameState().ticks}`;
+    tickStatus.textContent = '';
   };
 
   const updateNav = (id: ScreenId): void => {
@@ -197,7 +195,7 @@ export function mountApp(root: HTMLElement): void {
 
   // Mensagem inicial discreta (não é log da simulação).
   if (loadGame()) {
-    setMessage('Save local detectado. Use "Carregar" para continuar.');
+    setMessage('Carreira salva detectada.');
   } else {
     setMessage('Nenhum save local. Progresso atual está só na memória.');
   }
